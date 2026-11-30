@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><script async src="https://www.googletagmanager.com/gtag/js?id=G-FJGRNJFB15"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-FJGRNJFB15");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href;if(/apps\.apple\.com\/|testflight\.apple\.com\//.test(h)){gtag("event","download_click",{link_url:h,link_text:(a.textContent||"").trim().slice(0,60)});}},true);</script>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="text-scale" content="scale">
+<meta name="theme-color" content="#E9EBF6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#16193A" media="(prefers-color-scheme: dark)"><meta name="apple-itunes-app" content="app-id=6840898564">
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": "/ripstub/*"}, {"not": {"selector_matches": "[download],[target=_blank],.no-prerender"}}]}, "eagerness": "moderate"}]}</script>
+<title>iPhone Habit Tracker Widget for Home Screen and Lock Screen | Ripstub</title><meta name="description" content="Track habits from an iPhone Home Screen widget without opening the app. See what the Lock Screen and Live Activities can do, plus how to add them.">
+<link rel="canonical" href="https://sona-orbit.github.io/ripstub/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="zh-Hant" href="https://sona-orbit.github.io/ripstub/zh-Hant/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="zh-Hans" href="https://sona-orbit.github.io/ripstub/zh-Hans/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="en" href="https://sona-orbit.github.io/ripstub/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="es" href="https://sona-orbit.github.io/ripstub/es/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="de" href="https://sona-orbit.github.io/ripstub/de/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="fr" href="https://sona-orbit.github.io/ripstub/fr/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="pt-BR" href="https://sona-orbit.github.io/ripstub/pt-BR/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="ja" href="https://sona-orbit.github.io/ripstub/ja/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="ko" href="https://sona-orbit.github.io/ripstub/ko/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="vi" href="https://sona-orbit.github.io/ripstub/vi/blog/habit-widget-iphone-home-screen/"><link rel="alternate" hreflang="x-default" href="https://sona-orbit.github.io/ripstub/blog/habit-widget-iphone-home-screen/">
+<meta property="og:type" content="article"><meta property="og:title" content="iPhone Habit Tracker Widget for Home Screen and Lock Screen"><meta property="og:description" content="Track habits from an iPhone Home Screen widget without opening the app. See what the Lock Screen and Live Activities can do, plus how to add them."><meta property="og:url" content="https://sona-orbit.github.io/ripstub/blog/habit-widget-iphone-home-screen/"><meta property="og:image" content="https://sona-orbit.github.io/ripstub/assets/blog/habit-widget-iphone-home-screen/hero.jpg">
+<link rel="icon" href="/ripstub/assets/img/icon-180.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "iPhone Habit Tracker Widget for Home Screen and Lock Screen", "description": "Track habits from an iPhone Home Screen widget without opening the app. See what the Lock Screen and Live Activities can do, plus how to add them.", "inLanguage": "en", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "mainEntityOfPage": "https://sona-orbit.github.io/ripstub/blog/habit-widget-iphone-home-screen/", "image": "https://sona-orbit.github.io/ripstub/assets/blog/habit-widget-iphone-home-screen/hero.jpg", "author": {"@type": "Person", "name": "Sona Orbit", "jobTitle": "Independent developer"}, "publisher": {"@type": "Organization", "name": "Sona Orbit"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "If I tap a widget, does the app update too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ripstub's widget and app use the same data. Open the app after tapping to see the stub and the time you tore it off."}}, {"@type": "Question", "name": "Can I choose which three tickets the widget shows?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. They follow the order in “Today” in the app, and torn tickets move back automatically. To move a ticket toward the front, touch and hold it in the app and select “Move up”."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tickets and stubs are stored on your iPhone. You don't need internet to tap the widget."}}, {"@type": "Question", "name": "Is it available on iPad or Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Ripstub 1.0 is for iPhone only. There is no Apple Watch app."}}, {"@type": "Question", "name": "Are there ads on the widgets?", "acceptedAnswer": {"@type": "Answer", "text": "No. The free version's banner ad appears only inside the app, not on widgets, the Lock Screen, or Live Activities."}}]}</script><style>
+:root{--bg:#E9EBF6;--soft:#FFFFFF;--ink:#26232b;--muted:#6b6672;--line:rgba(0,0,0,.09);--accent:#3A3FA8}
+@media (prefers-color-scheme:dark){:root{--bg:#16193A;--soft:#2A2F58;--ink:#ece9f0;--muted:#a7a2ae;--line:rgba(255,255,255,.12);--accent:#A9B4FF}body .button{color:#16141a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Noto Sans TC","Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{max-width:760px;margin:0 auto;padding:16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top .brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--ink);text-decoration:none}.top .brand img{width:30px;height:30px;border-radius:8px}
+.top nav{margin-left:auto;display:flex;gap:16px;font-size:0.9375rem}.top nav a{text-decoration:none;color:var(--muted)}.top nav a.on{color:var(--accent);font-weight:600}
+main{max-width:760px;margin:0 auto;padding:8px 16px 48px}
+.eyebrow{color:var(--accent);font-size:0.8125rem;font-weight:600;letter-spacing:.04em;margin:8px 0 0}
+h1{font-size:clamp(1.625rem,1.2rem + 2vw,2.25rem);line-height:1.3;margin:6px 0 12px}h2{font-size:1.4375rem;line-height:1.4;margin:40px 0 12px}h3{font-size:1.1875rem;margin:26px 0 8px}
+.intro{font-size:1.125rem;color:var(--muted)}.meta{color:var(--muted);font-size:0.875rem}
+.langs{font-size:0.875rem;display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 18px}.langs a{text-decoration:none}.langs b{color:var(--ink)}
+figure{margin:22px 0}figure img{display:block;border-radius:18px;width:100%}
+.blog-shot{margin:26px auto;max-width:340px}.blog-shot.wide{max-width:100%}.blog-shot img{border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 26px rgba(0,0,0,.08)}.blog-shot figcaption{font-size:0.875rem;color:var(--muted);line-height:1.65;margin-top:10px}
+.toc{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:20px 0}.toc ol{margin:6px 0 0;padding-left:22px}
+.blog-note{background:var(--soft);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;font-size:0.9375rem;color:var(--muted)}
+.blog-src{font-size:0.875rem;color:var(--muted);margin-top:-4px}
+.blog-table.compact{display:table;table-layout:fixed;font-size:0.875rem}.blog-table.compact th,.blog-table.compact td{min-width:0;padding:6px 4px;text-align:center;white-space:nowrap}
+.blog-table{width:100%;border-collapse:collapse;font-size:0.9375rem;display:block;overflow-x:auto}.blog-table th,.blog-table td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;min-width:110px}
+.blog-table th{background:var(--soft)}
+.blog-faq h3{font-size:1.0625rem}blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--line);color:var(--muted)}
+.cta{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:22px;margin:40px 0 20px;text-align:center}.cta h2{margin:0 0 4px}
+.cta-mid{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:28px 0}.cta-mid p{margin:0;font-weight:600}.cta-mid .button{margin-top:0;padding:9px 18px;font-size:0.9375rem}
+.related{margin:36px 0 0}.related h2{margin:0 0 10px;font-size:1.1875rem}.related ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}.related a{text-decoration:none;font-weight:600}.related span{display:block;color:var(--muted);font-size:0.875rem;font-weight:400}
+.button{display:inline-block;margin-top:10px;padding:12px 22px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.cards{display:grid;gap:18px;margin-top:20px}.card{display:grid;grid-template-columns:200px 1fr;gap:16px;background:var(--soft);border:1px solid var(--line);border-radius:18px;overflow:hidden;color:var(--ink);text-decoration:none}
+.card img{width:100%;height:100%;object-fit:cover}.card div{padding:14px 16px 16px 0}.card h2{font-size:1.1875rem;margin:4px 0 6px}.card p{margin:0 0 8px;color:var(--muted);font-size:0.9375rem}.card strong{color:var(--accent);font-size:0.9375rem}
+@media (max-width:37.5em){.card{grid-template-columns:1fr}.card div{padding:0 16px 16px}}
+footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:0.875rem;display:flex;gap:14px;flex-wrap:wrap}footer a{color:var(--muted)}
+h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+</style></head><body>
+<header class="top"><a class="brand" href="/ripstub/"><img src="/ripstub/assets/img/icon-192.webp" alt="" width="30" height="30">Ripstub</a>
+<nav><a href="/ripstub/">Home</a><a class="on" href="/ripstub/blog/">Articles</a></nav></header>
+<main><p class="eyebrow">Ripstub · Articles</p><h1>iPhone Habit Tracker Widget for Home Screen and Lock Screen</h1><p class="intro">Want to track a habit with one tap on your Home Screen? Add the medium widget on an iPhone running iOS 17 or later. The Lock Screen widget shows how many habits you have left today, but tapping it opens the app. For timed habits, Live Activities let you check the time and tap Pause without unlocking your phone.</p><p class="meta"><time datetime="2026-12-01">2026-12-01</time> · About 5 min read</p><p class="langs"><a href="https://sona-orbit.github.io/ripstub/zh-Hant/blog/habit-widget-iphone-home-screen/">繁體中文</a><a href="https://sona-orbit.github.io/ripstub/zh-Hans/blog/habit-widget-iphone-home-screen/">简体中文</a><b>English</b><a href="https://sona-orbit.github.io/ripstub/es/blog/habit-widget-iphone-home-screen/">Español</a><a href="https://sona-orbit.github.io/ripstub/de/blog/habit-widget-iphone-home-screen/">Deutsch</a><a href="https://sona-orbit.github.io/ripstub/fr/blog/habit-widget-iphone-home-screen/">Français</a><a href="https://sona-orbit.github.io/ripstub/pt-BR/blog/habit-widget-iphone-home-screen/">Português</a><a href="https://sona-orbit.github.io/ripstub/ja/blog/habit-widget-iphone-home-screen/">日本語</a><a href="https://sona-orbit.github.io/ripstub/ko/blog/habit-widget-iphone-home-screen/">한국어</a><a href="https://sona-orbit.github.io/ripstub/vi/blog/habit-widget-iphone-home-screen/">Tiếng Việt</a></p><figure><img src="/ripstub/assets/blog/habit-widget-iphone-home-screen/hero.webp" alt="Three overlapping medium Ripstub widgets in Japanese, Traditional Chinese, and English, each showing tickets for Drink water, Read, and Journal" width="600" height="400" fetchpriority="high"></figure><nav class="toc"><strong>Contents</strong><ol><li><a href="#part-1">At a glance: what each widget can do</a></li><li><a href="#part-2">Home Screen: tap the medium widget</a></li><li><a href="#part-3">Small widget and Lock Screen: see what's left today</a></li><li><a href="#part-4">Timed habits: use Live Activities</a></li><li><a href="#part-5">How to add the widgets</a></li><li><a href="#part-6">Where to put your widgets</a></li><li><a href="#part-7">Frequently asked questions</a></li></ol></nav><article><section id="part-1"><h2>1. At a glance: what each widget can do</h2>
+<p>Here's how it works in Ripstub.</p>
+<table class="blog-table"><thead><tr><th>Where it goes</th><th>What it shows</th><th>Can you track a habit from it?</th></tr></thead><tbody>
+<tr><td>Home Screen · medium</td><td>Three of today's tickets and how many you've torn off</td><td>Yes. Tap “Tear” or “Punch” without opening the app</td></tr>
+<tr><td>Home Screen · small</td><td>Your next ticket and today's progress</td><td>No. Tapping opens the app</td></tr>
+<tr><td>Lock Screen</td><td>A circular count, your next ticket in the rectangular widget, or a count beside the date</td><td>No. Tapping opens the app</td></tr>
+<tr><td>Live Activities (while a timer is running)</td><td>The ticket being timed and elapsed time</td><td>Yes. Tap “Pause” or “Continue”</td></tr>
+</tbody></table>
+<p>If you only want one, add the medium widget.</p>
+</section>
+<p class="blog-note">I'm Sona Orbit, the solo developer of Ripstub (Chinese name 日日). These screenshots show Ripstub 1.0 widgets on an iPhone 11, using habits I added as examples. Whether you can tap a widget to track a habit in another app depends on that app. Updated December 2026.</p>
+
+<section id="part-2"><h2>2. Home Screen: tap the medium widget</h2>
+<p>Starting with iOS 17, developers can add buttons to widgets that work without opening the app. Apple explains how in its <a href="https://developer.apple.com/documentation/widgetkit/adding-interactivity-to-widgets-and-live-activities">developer documentation</a>.</p>
+<figure class="blog-shot wide"><img src="/ripstub/assets/blog/habit-widget-iphone-home-screen/en-medium.webp" alt="Ripstub medium widget: Drink water at 5/8 glasses can be punched, while Read 20 pages and Journal 3 lines can be torn off" width="1200" height="660" loading="lazy" decoding="async"><figcaption>Drink water has five holes punched. Tap “Punch” once to make it six. Tap “Tear” to complete Read or Journal.</figcaption></figure>
+<p>Ripstub's medium widget shows three tickets at a time:</p>
+<ul>
+<li>Untorn tickets come first. Recently torn tickets fill any remaining spots.</li>
+<li>For a counting habit like Drink water, each tap punches one hole. Once all the holes are punched, the button changes to “Tear”.</li>
+<li>You can't tear off a timed ticket here. Tapping “Timer” opens the app and starts the timer.</li>
+<li>After midnight, the widget automatically switches to the new day.</li>
+</ul>
+<p>Tapped by mistake? Open the app and tap “Undo” where that stub was. There's no Undo button on the widget.</p>
+</section>
+
+<section id="part-3"><h2>3. Small widget and Lock Screen: see what's left today</h2>
+<figure class="blog-shot wide"><img src="/ripstub/assets/blog/habit-widget-iphone-home-screen/en-small.webp" alt="Ripstub small widget and three Lock Screen widgets: circular, rectangular, and inline" width="1200" height="660" loading="lazy" decoding="async"><figcaption>The small widget is on the left. On the right, the circular, rectangular, and inline Lock Screen widgets are arranged top to bottom for comparison.</figcaption></figure>
+<p>The small widget shows only your next ticket. Each square at the bottom right represents one ticket. Filled squares are tickets you've torn off.</p>
+<p>There are three Lock Screen options. The circular and inline widgets show a count. For example, 2/6 means you've torn off two of six tickets. The rectangular widget shows the name of your next ticket and its reminder time, if you've set one.</p>
+<p>Tapping any of these opens Ripstub. They're useful if you just want to check your progress when you pick up your phone.</p>
+</section>
+
+<section id="part-4"><aside class="cta-mid"><p>Do it. Then tear off the stub.</p><a class="button" href="https://apps.apple.com/app/id6840898564">Download on the App Store</a></aside><h2>4. Timed habits: use Live Activities</h2>
+<p>For habits like Take a walk for 30 minutes or meditate for 10 minutes, Ripstub puts the ticket on your Lock Screen once you start the timer.</p>
+<figure class="blog-shot wide"><img src="/ripstub/assets/blog/habit-widget-iphone-home-screen/en-timer.webp" alt="Ripstub Live Activity: Take a walk timer at 18 minutes 26 seconds toward a 30-minute goal, with a Pause button on the right" width="1200" height="560" loading="lazy" decoding="async"><figcaption>The walk has lasted 18 minutes 26 seconds toward a 30-minute goal. You can pause it on the right.</figcaption></figure>
+<p>You can't tear off this ticket until the time is up. You can stop partway through and keep the time you've already logged, then continue later.</p>
+<p>You don't need to add Live Activities yourself. If one doesn't appear, find Ripstub in “Settings” and check whether “Live Activities” is turned on.</p>
+</section>
+
+<section id="part-5"><h2>5. How to add the widgets</h2>
+<p>These steps follow <a href="https://support.apple.com/118610">Apple's support instructions</a>.</p>
+<h3>Add a Home Screen widget</h3>
+<ol>
+<li>Touch and hold an empty area of the Home Screen until the apps jiggle.</li>
+<li>Tap “Edit” in the upper-left corner, then tap “Add Widget”.</li>
+<li>Find Ripstub, swipe to the medium widget, and tap “Add Widget”.</li>
+<li>Tap “Done”.</li>
+</ol>
+<p>On iOS 18 or later, there's a quicker way: touch and hold the Ripstub icon, then select the medium widget icon to turn the app icon into a widget.</p>
+<h3>Add a Lock Screen widget</h3>
+<ol>
+<li>Touch and hold the Lock Screen until “Customize” appears. Tap it and select Lock Screen.</li>
+<li>Tap “Add Widgets” and choose Ripstub's circular or rectangular widget.</li>
+<li>For the widget beside the date, tap the date line to change it.</li>
+<li>Tap “Done”.</li>
+</ol>
+<p>If you can't find the widget right after installing the app, open the app once, then look again.</p>
+</section>
+
+<section id="part-6"><h2>6. Where to put your widgets</h2>
+<p>These suggestions follow how the widgets display tickets. Adjust them to fit your habits.</p>
+<ul>
+<li><strong>Put it on the first Home Screen page.</strong> You'll see it when you unlock your phone, without swiping.</li>
+<li><strong>Choose your first three tickets.</strong> The medium widget shows only three at a time. If you have six tickets in a day, the next three move up as you tear off the first three.</li>
+<li><strong>Put counting habits first.</strong> If you tap Drink water eight times a day, putting it first saves a step. To change the order, tap “Move up” in the app.</li>
+<li><strong>Add reminders for bedtime habits.</strong> You can put Go to bed early and Journal later in the list and set reminder times for them.</li>
+</ul>
+</section>
+
+<section id="part-7"><h2>7. Frequently asked questions</h2><div class="blog-faq">
+<h3>If I tap a widget, does the app update too?</h3><p>Yes. Ripstub's widget and app use the same data. Open the app after tapping to see the stub and the time you tore it off.</p>
+<h3>Can I choose which three tickets the widget shows?</h3><p>Not yet. They follow the order in “Today” in the app, and torn tickets move back automatically. To move a ticket toward the front, touch and hold it in the app and select “Move up”.</p>
+<h3>Does it work without internet?</h3><p>Yes. Tickets and stubs are stored on your iPhone. You don't need internet to tap the widget.</p>
+<h3>Is it available on iPad or Apple Watch?</h3><p>Ripstub 1.0 is for iPhone only. There is no Apple Watch app.</p>
+<h3>Are there ads on the widgets?</h3><p>No. The free version's banner ad appears only inside the app, not on widgets, the Lock Screen, or Live Activities.</p>
+</div></section></article><aside class="cta"><h2>Do it. Then tear off the stub.</h2><p>iPhone · iOS 17 or later · Free, with one banner ad</p><a class="button" href="https://apps.apple.com/app/id6840898564">Download on the App Store</a></aside><p><a href="/ripstub/blog/">← Back to articles</a></p></main>
+<footer><span>© Sona Orbit</span><a href="/ripstub/">Home</a><a href="/ripstub/blog/">Articles</a><a href="/ripstub/privacy/">Privacy</a><a href="/ripstub/support/">Support</a><a href="https://sona-orbit.github.io/">Sona Orbit</a></footer>
+</body></html>

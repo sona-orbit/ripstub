@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "habit-widget-iphone-home-screen",
+  "date": "2026-12-01",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/ripstub/runs/2026-12-01-habit-widget-iphone-home-screen",
+  "langs": {
+   "zh-Hant": {
+    "title": "不開 App 就能記習慣：iPhone 主畫面與鎖定畫面的習慣小工具怎麼放",
+    "desc": "iOS 17 起，小工具上的按鈕可以直接按，記一次習慣不用打開 App。整理中型、小型、鎖定畫面、即時動態四個位置各能做什麼，附加入步驟和真的截圖。",
+    "hero_alt": "三張日日的中型小工具截圖疊在一起，分別是日文、繁體中文和英文，每張都有喝水、閱讀、日記三張票"
+   },
+   "zh-Hans": {
+    "title": "不开 App 就能记习惯：iPhone 主屏幕与锁屏的习惯小组件怎么放",
+    "desc": "iOS 17 起，小组件上的按钮可以直接按，记一次习惯不用打开 App。整理中型、小型、锁屏、实时活动四个位置各能做什么，附加入步骤和真的截图。",
+    "hero_alt": "三张日日的中型小组件截图叠在一起，分别是日文、繁体中文和英文，每张都有喝水、阅读、日记三张票"
+   },
+   "en": {
+    "title": "iPhone Habit Tracker Widget for Home Screen and Lock Screen",
+    "desc": "Track habits from an iPhone Home Screen widget without opening the app. See what the Lock Screen and Live Activities can do, plus how to add them.",
+    "hero_alt": "Three overlapping medium Ripstub widgets in Japanese, Traditional Chinese, and English, each showing tickets for Drink water, Read, and Journal"
+   },
+   "es": {
+    "title": "Widget para seguir hábitos en la pantalla de inicio del iPhone",
+    "desc": "Sigue tus hábitos desde un widget del iPhone sin abrir la app. Descubre qué muestran la pantalla de bloqueo y las Actividades en directo y cómo añadirlos.",
+    "hero_alt": "Tres widgets medianos de Ripstub superpuestos, en japonés, chino tradicional e inglés, con boletos para Beber agua, Leer y Diario"
+   },
+   "de": {
+    "title": "Habit-Tracker fürs iPhone: Home- und Sperrbildschirm-Widgets",
+    "desc": "Erfasse Gewohnheiten direkt per iPhone-Widget. Erfahre, was auf dem Sperrbildschirm und mit Live-Aktivitäten möglich ist und wie du die Widgets hinzufügst.",
+    "hero_alt": "Drei überlappende mittlere Ripstub-Widgets auf Japanisch, traditionellem Chinesisch und Englisch mit Tickets für Wasser trinken, Lesen und Tagebuch"
+   },
+   "fr": {
+    "title": "Widget de suivi des habitudes sur l’écran d’accueil iPhone",
+    "desc": "Suivez vos habitudes depuis un widget sur l’écran d’accueil de votre iPhone, sans ouvrir l’app. Découvrez aussi l’écran verrouillé et les Activités en direct.",
+    "hero_alt": "Trois widgets moyens Ripstub superposés, en japonais, en chinois traditionnel et en anglais, avec des tickets pour Boire de l’eau, Lire et Journal"
+   },
+   "pt-BR": {
+    "title": "Widget de hábitos para as telas do iPhone: como usar",
+    "desc": "Acompanhe hábitos pelo widget da Tela de Início sem abrir o app. Veja o que a Tela Bloqueada e as Atividades ao Vivo fazem e como adicioná-los.",
+    "hero_alt": "Três widgets médios do Ripstub sobrepostos, em japonês, chinês tradicional e inglês, com ingressos para Beber água, Ler e Diário"
+   },
+   "ja": {
+    "title": "iPhoneのホーム画面・ロック画面に習慣ウィジェットを追加する方法",
+    "desc": "iOS 17からは、ウィジェットのボタンでアプリを開かずに習慣を記録できます。4つの表示場所でできること、追加手順、実際のスクリーンショットを紹介します。",
+    "hero_alt": "日日の中サイズのウィジェットのスクリーンショット3枚を重ねた画像。日本語、繁体字中国語、英語で、それぞれに水を飲む、読む、日記の3枚のチケットが表示されている"
+   },
+   "ko": {
+    "title": "iPhone 홈 화면·잠금 화면에 습관 위젯 추가하는 방법",
+    "desc": "iOS 17부터 위젯에서 앱을 열지 않고 습관을 기록할 수 있어요. 중형·소형 위젯, 잠금 화면, 실시간 현황의 차이와 추가 방법을 살펴봐요.",
+    "hero_alt": "일본어, 번체 중국어, 영어로 된 Ripstub 중형 위젯 스크린샷 세 장이 겹쳐 있고, 각 화면에 물 마시기, 읽기, 일기 티켓 세 장이 보이는 모습"
+   },
+   "vi": {
+    "title": "Cách thêm tiện ích thói quen trên màn hình chính và màn hình khóa iPhone",
+    "desc": "Từ iOS 17, bạn có thể ghi nhận thói quen ngay trên tiện ích. Xem cách thêm tiện ích vào màn hình chính và màn hình khóa.",
+    "hero_alt": "Ba ảnh chụp tiện ích cỡ vừa của Ripstub xếp chồng lên nhau, lần lượt bằng tiếng Nhật, tiếng Trung phồn thể và tiếng Anh; mỗi ảnh có ba vé Uống nước, Đọc và Nhật ký"
+   }
+  }
+ }
+]
