@@ -2,7 +2,7 @@
 
 Ripstub is an iPhone habit app. Every habit is a ticket: do it, pull the stub along the perforation until it rips, and the stub goes into your stub book with the time on it.
 
-[Website](https://sonaorbit.app/ripstub/) · [How to use](https://sonaorbit.app/ripstub/support/) · [Privacy](https://sonaorbit.app/ripstub/privacy/)
+[Website](https://sona-orbit.github.io/ripstub/) · [How to use](https://sona-orbit.github.io/ripstub/support/) · [Privacy](https://sona-orbit.github.io/ripstub/privacy/)
 
 ## Features
 
@@ -14,6 +14,6 @@ Ripstub is an iPhone habit app. Every habit is a ticket: do it, pull the stub al
 
 ## About this repository
 
-- Source of the Ripstub website, live at https://sonaorbit.app/ripstub/
+- Source of the Ripstub website, live at https://sona-orbit.github.io/ripstub/
 - Home, help and privacy pages in ten languages, plain static HTML and CSS.
 - Made by Sona Orbit. Issues and pull requests are closed; please use "Report a problem" in the app's settings.
